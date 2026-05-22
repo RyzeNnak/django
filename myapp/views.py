@@ -1,16 +1,7 @@
-from django.shortcuts import render
-from .forms import EjemploForm
+from django.shortcuts import render, redirect
+
+def login_view(request):
+    return render(request, 'myapp/login.html')
 
 def index(request):
     return render(request, 'myapp/index.html')
-
-def formulario(request):
-    form = EjemploForm()
-    return render(request, 'myapp/form.html', {'form': form})
-
-def dashboard(request):
-    return render(request, 'myapp/dashboard.html')
-
-
-
-
